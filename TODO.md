@@ -64,11 +64,11 @@ Updated: 2026-02-06
 - [ ] create page from bibtex (also for fcbond.github.io)
 
 ### Index Page "Current Research" Links
-- [ ] `http://compling.hss.ntu.edu.sg/omw/` — OMW has moved to https://omwn.org/
-- [ ] `http://compling.hss.ntu.edu.sg/wnja/index.en.html` — Japanese Wordnet, check URL
-- [ ] `http://compling.hss.ntu.edu.sg/ntumc/` — NTU Multilingual Corpus, likely dead
+- [x] `http://compling.hss.ntu.edu.sg/omw/` — OMW has moved to https://omwn.org/
+- [x] `http://compling.hss.ntu.edu.sg/wnja/index.en.html` — Japanese Wordnet, check URL
+- [x] `http://compling.hss.ntu.edu.sg/ntumc/` — NTU Multilingual Corpus, likely dead
 - [ ] `http://mow.nonochnein.com/` — Myanmar Open Wordnet, check if still live
-- [ ] `http://wn-msa.sourceforge.net/` — Wordnet Bahasa, check if still live
+- [x] `http://wn-msa.sourceforge.net/` — Wordnet Bahasa, check if still live
 - [ ] DELPH-IN links — check if still live
 
 ### Links Page (`links.html`)
